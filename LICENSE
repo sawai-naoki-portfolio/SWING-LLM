@@ -1,0 +1,28 @@
+Copyright (c) 2026 澤井直輝. All rights reserved.
+
+このリポジトリは、採用の検討などのために内容を閲覧していただく目的で公開している
+ポートフォリオ作品です。オープンソースとしての利用許諾ではありません。
+
+1. 著作権は、下の「第三者のもの」を除き、作者（澤井直輝）にあります。
+2. GitHub 上で自由に閲覧できます。
+3. 作者の事前の許可なく、複製・改変・再配布、および製品・サービス・学習データなどへの
+   利用をすることは認めていません。
+4. GitHub の利用規約が利用者に認めている範囲（GitHub 上での表示やフォークなど）と、
+   著作権法で許可なく行える利用は、この文書によって制限されません。
+5. 内容は現状のまま公開しており、動作や正確さは保証しません。
+
+第三者のもの
+
+次のものは作者の著作物ではなく、それぞれの権利者のライセンスや利用条件に従います。
+この文書は、それらの条件を変更しません。
+
+- prototype/requirements.txt で指定している依存パッケージと、実行時に取得する
+  外部の学習済みモデル・データセット（いずれもこのリポジトリには含みません）
+
+----------------------------------------------------------------------
+
+This repository is published for viewing only, as a portfolio. No license is
+granted to copy, modify, redistribute or otherwise use its contents without
+prior permission from the author, except as allowed by the GitHub Terms of
+Service or by applicable law. Third-party materials listed above remain under
+their own licenses. Provided "as is", without warranty of any kind.
